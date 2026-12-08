@@ -66,7 +66,7 @@
 
 Arena AI (now operating as Arena Physica) is a New York-headquartered applied-research company building what it calls "electromagnetic superintelligence." Its flagship product, Atlas, is an AI-powered hardware-engineering platform that pairs general intelligence with deterministic physics models to accelerate the design, verification, and debugging of electronic and RF hardware. Atlas ingests telemetry, schematics, CAD files, and firmware, then connects via API or MCP (Model Context Protocol) to engineering toolchains such as Jira, GitHub, Altium, Cadence, and SPICE simulators, and to test equipment from vendors like Keysight and Tektronix. Atlas RF Studio, the company's RF design tool, is currently in beta. The company operates from New York City (HQ), San Francisco, and Los Angeles.
 
-**Areas:** Company · Enterprise Saas · Artificial Intelligence · Hardware Engineering · Radio Frequency · Electromagnetics · MCP · Applied Research · Semiconductors
+**Areas:** Company · Enterprise Saas · Artificial Intelligence · Hardware Engineering · Radio Frequency · Electromagnetics · MCP · Applied Research · Semiconductors · Enterprise · Data · Analytics
 
 ## Arena AI on APIs.io
 
@@ -80,7 +80,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Arena Ai Domain Security](https://apis.io/security/arena-ai/arena-ai-domain-security/)
+- [Arena AI Domain Security](https://apis.io/security/arena-ai/arena-ai-domain-security/)
 
 ## Where to find this API
 
@@ -93,7 +93,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 9.2** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 10.1** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -102,7 +102,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 21.1 |
+| Access clarity | 29.8 |
 
 **Agent readiness 0.0** — human-only
 
@@ -127,8 +127,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/arena-ai/](https://apis.io/providers/arena-ai/).
 
